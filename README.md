@@ -20,7 +20,6 @@ This project, written in **C** using the **SDL2** graphics library, visually dem
 | **Merge Sort**     | O(n\log n) |  O(n\log n)  | O(n\log n) |        O(n)      |
 | **Quick Sort**     | O(n\log n) |  O(n\log n)  |    O(n²)   |      O(log n)    |
 
-*(Note: Update this table to match the exact sorting algorithms inside your `sort/` folder).*
 
 ---
 
